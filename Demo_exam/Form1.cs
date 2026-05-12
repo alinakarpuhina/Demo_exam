@@ -16,7 +16,7 @@ namespace Demo_exam
         {
             InitializeComponent();
         }
-        static string 
+        //static string 
         private void label1_Click(object sender, EventArgs e)
         {
 
@@ -33,6 +33,11 @@ namespace Demo_exam
         }
 
         private void label_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
         {
 
         }

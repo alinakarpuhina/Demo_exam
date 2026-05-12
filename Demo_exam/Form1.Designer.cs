@@ -121,7 +121,7 @@
             this.label.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.label.AutoSize = true;
             this.label.Font = new System.Drawing.Font("Times New Roman", 26F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label.Location = new System.Drawing.Point(173, 90);
+            this.label.Location = new System.Drawing.Point(234, 92);
             this.label.Name = "label";
             this.label.Size = new System.Drawing.Size(219, 40);
             this.label.TabIndex = 8;
@@ -131,7 +131,7 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::Demo_exam.Properties.Resources.Icon;
-            this.pictureBox1.Location = new System.Drawing.Point(503, 73);
+            this.pictureBox1.Location = new System.Drawing.Point(476, 75);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(75, 57);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -158,6 +158,7 @@
             this.MaximizeBox = false;
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
