@@ -84,5 +84,11 @@
   <ItemGroup>
     <None Include="Resources\Icon.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\connectionString.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="script_02.sql" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

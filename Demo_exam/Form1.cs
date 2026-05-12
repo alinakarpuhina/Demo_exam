@@ -16,7 +16,13 @@ namespace Demo_exam
         {
             InitializeComponent();
         }
-        //static string 
+
+        static string connectionString = @"Data Source=172.19.235.170;Initial Catalog=Karpuhina;User ID=stud;Password=1234";
+
+
+
+
+
         private void label1_Click(object sender, EventArgs e)
         {
 
