@@ -30,8 +30,8 @@
         {
             this.login = new System.Windows.Forms.Label();
             this.password = new System.Windows.Forms.Label();
-            this.loginBox = new System.Windows.Forms.TextBox();
-            this.passwordBox = new System.Windows.Forms.TextBox();
+            this.loginTextBox = new System.Windows.Forms.TextBox();
+            this.passwordTextBox = new System.Windows.Forms.TextBox();
             this.loginButton = new System.Windows.Forms.Button();
             this.GuestButton = new System.Windows.Forms.Button();
             this.ExitButton = new System.Windows.Forms.Button();
@@ -63,23 +63,23 @@
             this.password.TabIndex = 1;
             this.password.Text = "Пароль";
             // 
-            // loginBox
+            // loginTextBox
             // 
-            this.loginBox.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.loginBox.Font = new System.Drawing.Font("Times New Roman", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.loginBox.Location = new System.Drawing.Point(398, 173);
-            this.loginBox.Name = "loginBox";
-            this.loginBox.Size = new System.Drawing.Size(100, 29);
-            this.loginBox.TabIndex = 2;
+            this.loginTextBox.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.loginTextBox.Font = new System.Drawing.Font("Times New Roman", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.loginTextBox.Location = new System.Drawing.Point(398, 173);
+            this.loginTextBox.Name = "loginTextBox";
+            this.loginTextBox.Size = new System.Drawing.Size(100, 29);
+            this.loginTextBox.TabIndex = 2;
             // 
-            // passwordBox
+            // passwordTextBox
             // 
-            this.passwordBox.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.passwordBox.Font = new System.Drawing.Font("Times New Roman", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.passwordBox.Location = new System.Drawing.Point(398, 214);
-            this.passwordBox.Name = "passwordBox";
-            this.passwordBox.Size = new System.Drawing.Size(100, 29);
-            this.passwordBox.TabIndex = 3;
+            this.passwordTextBox.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.passwordTextBox.Font = new System.Drawing.Font("Times New Roman", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.passwordTextBox.Location = new System.Drawing.Point(398, 214);
+            this.passwordTextBox.Name = "passwordTextBox";
+            this.passwordTextBox.Size = new System.Drawing.Size(100, 29);
+            this.passwordTextBox.TabIndex = 3;
             // 
             // loginButton
             // 
@@ -93,6 +93,7 @@
             this.loginButton.TabIndex = 4;
             this.loginButton.Text = "Войти";
             this.loginButton.UseVisualStyleBackColor = false;
+            this.loginButton.Click += new System.EventHandler(this.loginButton_Click);
             // 
             // GuestButton
             // 
@@ -105,6 +106,7 @@
             this.GuestButton.TabIndex = 5;
             this.GuestButton.Text = "Гость";
             this.GuestButton.UseVisualStyleBackColor = false;
+            this.GuestButton.Click += new System.EventHandler(this.GuestButton_Click);
             // 
             // ExitButton
             // 
@@ -116,6 +118,7 @@
             this.ExitButton.TabIndex = 6;
             this.ExitButton.Text = "Выйти";
             this.ExitButton.UseVisualStyleBackColor = true;
+            this.ExitButton.Click += new System.EventHandler(this.ExitButton_Click);
             // 
             // label
             // 
@@ -150,15 +153,15 @@
             this.Controls.Add(this.ExitButton);
             this.Controls.Add(this.GuestButton);
             this.Controls.Add(this.loginButton);
-            this.Controls.Add(this.passwordBox);
-            this.Controls.Add(this.loginBox);
+            this.Controls.Add(this.passwordTextBox);
+            this.Controls.Add(this.loginTextBox);
             this.Controls.Add(this.password);
             this.Controls.Add(this.login);
             this.Font = new System.Drawing.Font("Times New Roman", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = " ";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
@@ -170,8 +173,8 @@
 
         private System.Windows.Forms.Label login;
         private System.Windows.Forms.Label password;
-        private System.Windows.Forms.TextBox loginBox;
-        private System.Windows.Forms.TextBox passwordBox;
+        private System.Windows.Forms.TextBox loginTextBox;
+        private System.Windows.Forms.TextBox passwordTextBox;
         private System.Windows.Forms.Button loginButton;
         private System.Windows.Forms.Button GuestButton;
         private System.Windows.Forms.Button ExitButton;
